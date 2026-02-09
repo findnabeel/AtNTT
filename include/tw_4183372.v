@@ -1,0 +1,11 @@
+wire [2*NBITS-1 :0] t4 = t0 << 2;
+wire [2*NBITS-1 :0] t3 = t4 - t0;
+wire [2*NBITS-1 :0] t6 = t0 << 4;
+wire [2*NBITS-1 :0] t5 = t3 + t6;
+wire [2*NBITS-1 :0] t8 = t3 << 3;
+wire [2*NBITS-1 :0] t7 = t5 + t8;
+wire [2*NBITS-1 :0] t10 = t7 << 6;
+wire [2*NBITS-1 :0] t9 = t10 - t5;
+wire [2*NBITS-1 :0] t11 = t0 << 20;
+wire [2*NBITS-1 :0] t2 = t11 - t9;
+wire [2*NBITS-1 :0] t1 = t2 << 2;
