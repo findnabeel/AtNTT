@@ -1,0 +1,1 @@
+@TNTT is an end-to-end framework for optimizing Number Theoretic Transform (NTT) architectures targeted to specific post-quantum cryptography (PQC) algorithms. By applying constant multiplication optimization and fully pipelined architecture generation, @NTT produces high-throughput, resource-efficient N-point RTL tailored to the target PQC algorithm.
